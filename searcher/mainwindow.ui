@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x><y>0</y>
+    <width>900</width><height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Поисковая система</string>
+  </property>
+  
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    
+    <item>
+     <widget class="QTabWidget" name="tabWidget">
+            
+      <widget class="QWidget" name="searchTab">
+       <layout class="QVBoxLayout" name="verticalLayout_2">
+             
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout">
+          <item>
+           <widget class="QLabel" name="label">
+            <property name="text">
+             <string>Запрос:</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLineEdit" name="searchInput">
+            <property name="placeholderText">
+             <string>Введите слова через пробел (максимум 4 слова)</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="searchButton">
+            <property name="text">
+             <string>Искать</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+              
+        <item>
+         <widget class="QListWidget" name="resultsList"/>
+        </item>
+             
+        <item>
+         <widget class="QLabel" name="statusLabel">
+          <property name="text">
+           <string>Готов</string>
+          </property>
+         </widget>
+        </item>
+        
+       </layout>
+      </widget>
+      
+      <widget class="QWidget" name="statsTab">
+       <layout class="QVBoxLayout" name="verticalLayout_3">
+        
+        <item>
+         <widget class="QPushButton" name="refreshButton">
+          <property name="text">
+           <string>Обновить статистику</string>
+          </property>
+         </widget>
+        </item>
+        
+        <item>
+         <widget class="QTableWidget" name="wordsTable">
+          <column>
+           <property name="text">
+            <string>Слово</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Документов</string>
+           </property>
+          </column>
+         </widget>
+        </item>
+        
+        <item>
+         <widget class="QListWidget" name="docsList"/>
+        </item>
+        
+       </layout>
+      </widget>
+      
+     </widget>
+    </item>
+    
+   </layout>
+  </widget>
+  
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
